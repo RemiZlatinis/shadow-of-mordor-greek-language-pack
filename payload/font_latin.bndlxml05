@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding='UTF-8'?>
+<ResourceBundle>
+	<Header>
+		<Resource>Bundle Asset List</Resource>
+		<Version>2</Version>
+		<File>interface\bundles\gfx\font_latin.embb</File>
+		<BundleType>Interface</BundleType>
+		<Platform>PC</Platform>
+		<SizeLimit>21849999</SizeLimit>
+	</Header>
+	<BundleAssetList>
+		<BundleAsset>
+			<Type>Asset</Type>
+			<Name>interface\fonts\fonts_latin.gfx</Name>
+			<WildcardResult>False</WildcardResult>
+			<Size>2793269</Size>
+		</BundleAsset>
+	</BundleAssetList>
+	<TotalAssetSize>
+		<Size>2793269</Size>
+	</TotalAssetSize>
+</ResourceBundle>

@@ -1,0 +1,22 @@
+<?xml version="1.0" encoding='UTF-8'?>
+<ResourceBundle>
+	<Header>
+		<Resource>Bundle Asset List</Resource>
+		<Version>2</Version>
+		<File>globalbundles\globalresources_en.embb</File>
+		<BundleType>Global</BundleType>
+		<Platform>PC</Platform>
+		<SizeLimit>78643200</SizeLimit>
+	</Header>
+	<BundleAssetList>
+		<BundleAsset>
+			<Type>Asset</Type>
+			<Name>database\string\english\string.strdb</Name>
+			<WildcardResult>False</WildcardResult>
+			<Size>3816492</Size>
+		</BundleAsset>
+	</BundleAssetList>
+	<TotalAssetSize>
+		<Size>3816492</Size>
+	</TotalAssetSize>
+</ResourceBundle>
