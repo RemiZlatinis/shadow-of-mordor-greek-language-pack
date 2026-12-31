@@ -1,15 +1,15 @@
 {
   "package": "shadow-of-mordor-greek",
-  "version": "0.3.0",
-  "built_at": "2026-12-30T17:32:58Z",
+  "version": "0.3.1",
+  "built_at": "2026-12-31T20:36:29Z",
   "placeholder": false,
   "payloads": {
     "globalresources_en.embb": {
-      "sha256": "e843f4f621aaac89998436e2af225a6521f5db4c9bd184b75b0bc2ae50e1173e",
-      "size": 3948288
+      "sha256": "fa3ff7afffe6d7dcd8dff2ea5397c8caccc816bf1577b66688dc2d99c07f7dbb",
+      "size": 3948312
     },
     "globalresources_en.bndlxml05": {
-      "sha256": "9c94980a808304019a333848b286c1984fab06dd3647739f079d37ab7e6d5282",
+      "sha256": "217984d4e00ea0861683299d2aa88d617215882fbad0f34d9598d440db80ac2d",
       "size": 601
     },
     "globalresources_en.subtitles.embb": {
@@ -37,9 +37,9 @@
     "sorted": true,
     "bad_utf16": 0,
     "duplicate_hashes": 0,
-    "payload_size": 3948204,
+    "payload_size": 3948228,
     "payload_offset": 84,
-    "file_bytes": 3948288
+    "file_bytes": 3948312
   },
   "subtitles": {
     "index_count": 32638,
@@ -66,7 +66,7 @@
   },
   "tools": {
     "install.sh": "6dcc75319650ed3a4bd44c0501f6213209a2e54711987485e31f0e2606886213",
-    "tools/install.py": "9446b27242eb2d93cdf472f5c7fd01d5d67210448814da9ce49ad5b2fec77754",
+    "tools/install.py": "02900c61745a93decbedf703431a9ab3decdd2a09703773b0197dc00f48c03a9",
     "tools/ltar05.py": "07c6cb333c5233b4ed7a52099f11d1fbe0a40dab6545b25b004b4122f7c6b54e",
     "tools/parse_embb.py": "23e9c0faed8c30de9fe8abc5e7627b0549cb3ad6c87c7e347871c760055bd798",
     "README.md": "6798939b83687c39b77612128e1da7780255e8e8b470b9a701fac5f55a460874",

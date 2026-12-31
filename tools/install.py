@@ -37,7 +37,7 @@ import zlib
 from datetime import datetime, timezone
 from pathlib import Path
 
-VERSION = "0.3.0"
+VERSION = "0.3.1"
 TOOL_NAME = "shadow-of-mordor-greek"
 
 # Never leave __pycache__/*.pyc inside the package folder or the game folder.
