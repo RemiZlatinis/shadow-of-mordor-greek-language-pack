@@ -13,10 +13,10 @@
 			<Type>Asset</Type>
 			<Name>database\string\english\string.strdb</Name>
 			<WildcardResult>False</WildcardResult>
-			<Size>3948228</Size>
+			<Size>3947684</Size>
 		</BundleAsset>
 	</BundleAssetList>
 	<TotalAssetSize>
-		<Size>3948228</Size>
+		<Size>3947684</Size>
 	</TotalAssetSize>
 </ResourceBundle>
