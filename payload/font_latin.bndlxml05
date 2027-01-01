@@ -13,10 +13,10 @@
 			<Type>Asset</Type>
 			<Name>interface\fonts\fonts_latin.gfx</Name>
 			<WildcardResult>False</WildcardResult>
-			<Size>2793269</Size>
+			<Size>2793277</Size>
 		</BundleAsset>
 	</BundleAssetList>
 	<TotalAssetSize>
-		<Size>2793269</Size>
+		<Size>2793277</Size>
 	</TotalAssetSize>
 </ResourceBundle>
