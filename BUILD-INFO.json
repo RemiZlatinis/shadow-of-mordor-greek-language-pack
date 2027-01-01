@@ -1,15 +1,15 @@
 {
   "package": "shadow-of-mordor-greek",
   "version": "0.3.2",
-  "built_at": "2027-01-01T16:08:39Z",
+  "built_at": "2027-01-01T16:23:04Z",
   "placeholder": false,
   "payloads": {
     "globalresources_en.embb": {
-      "sha256": "75cf2767634b1c6056ad34cbe126f394dd02dde8e6b97da41b7855facaa04075",
-      "size": 3947768
+      "sha256": "b421f13e22768f44cf5294c6df0ad4f7b5fad4d9cfcc8783e6c1f0b4acbe9fad",
+      "size": 3947784
     },
     "globalresources_en.bndlxml05": {
-      "sha256": "9805f837354511de8509a12dac889019d69796aafc4e68c42ef7800f62a5c81c",
+      "sha256": "f119c1a3324efd755f2f73413cefabff57b5e0573f1c4d0e3e4eadaf0c56a8af",
       "size": 601
     },
     "globalresources_en.subtitles.embb": {
@@ -37,9 +37,9 @@
     "sorted": true,
     "bad_utf16": 0,
     "duplicate_hashes": 0,
-    "payload_size": 3947684,
+    "payload_size": 3947700,
     "payload_offset": 84,
-    "file_bytes": 3947768
+    "file_bytes": 3947784
   },
   "subtitles": {
     "index_count": 32638,
