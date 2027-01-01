@@ -1,23 +1,23 @@
 {
   "package": "shadow-of-mordor-greek",
-  "version": "0.3.1",
-  "built_at": "2026-12-31T20:36:29Z",
+  "version": "0.3.2",
+  "built_at": "2027-01-01T16:23:04Z",
   "placeholder": false,
   "payloads": {
     "globalresources_en.embb": {
-      "sha256": "fa3ff7afffe6d7dcd8dff2ea5397c8caccc816bf1577b66688dc2d99c07f7dbb",
-      "size": 3948312
+      "sha256": "b421f13e22768f44cf5294c6df0ad4f7b5fad4d9cfcc8783e6c1f0b4acbe9fad",
+      "size": 3947784
     },
     "globalresources_en.bndlxml05": {
-      "sha256": "217984d4e00ea0861683299d2aa88d617215882fbad0f34d9598d440db80ac2d",
+      "sha256": "f119c1a3324efd755f2f73413cefabff57b5e0573f1c4d0e3e4eadaf0c56a8af",
       "size": 601
     },
     "globalresources_en.subtitles.embb": {
-      "sha256": "d65d97d57b7d295b526aadc15838fed2c5e5d04969b24626a6a1e22888d891a2",
-      "size": 3816616
+      "sha256": "c2c9d3d61a136673450f882948826bd633cc0b12cb2aed782de1167be3830822",
+      "size": 3816584
     },
     "globalresources_en.subtitles.bndlxml05": {
-      "sha256": "248118090ab5424a60b1e67551caf1e0adce0442f2334778ca810dc3cbc12311",
+      "sha256": "0afbb51ea995c831c49dcc53c7cb7bb093100288b05cba8894de13d2fa20ec1f",
       "size": 601
     },
     "font_latin.embb": {
@@ -37,9 +37,9 @@
     "sorted": true,
     "bad_utf16": 0,
     "duplicate_hashes": 0,
-    "payload_size": 3948228,
+    "payload_size": 3947700,
     "payload_offset": 84,
-    "file_bytes": 3948312
+    "file_bytes": 3947784
   },
   "subtitles": {
     "index_count": 32638,
@@ -49,9 +49,9 @@
     "sorted": true,
     "bad_utf16": 0,
     "duplicate_hashes": 0,
-    "payload_size": 3816532,
+    "payload_size": 3816500,
     "payload_offset": 84,
-    "file_bytes": 3816616
+    "file_bytes": 3816584
   },
   "font": {
     "file_bytes": 2793349,
@@ -66,7 +66,7 @@
   },
   "tools": {
     "install.sh": "6dcc75319650ed3a4bd44c0501f6213209a2e54711987485e31f0e2606886213",
-    "tools/install.py": "02900c61745a93decbedf703431a9ab3decdd2a09703773b0197dc00f48c03a9",
+    "tools/install.py": "39ec3ebf288ccacf2a66336092abc272db12343457f624a9fe5cb8dfaa600e32",
     "tools/ltar05.py": "07c6cb333c5233b4ed7a52099f11d1fbe0a40dab6545b25b004b4122f7c6b54e",
     "tools/parse_embb.py": "23e9c0faed8c30de9fe8abc5e7627b0549cb3ad6c87c7e347871c760055bd798",
     "README.md": "6798939b83687c39b77612128e1da7780255e8e8b470b9a701fac5f55a460874",
