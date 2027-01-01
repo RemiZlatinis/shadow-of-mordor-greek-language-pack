@@ -1,19 +1,19 @@
 {
   "package": "shadow-of-mordor-greek",
-  "version": "0.3.2",
-  "built_at": "2027-01-01T16:23:04Z",
+  "version": "0.3.3",
+  "built_at": "2027-01-01T17:56:29Z",
   "placeholder": false,
   "payloads": {
     "globalresources_en.embb": {
-      "sha256": "b421f13e22768f44cf5294c6df0ad4f7b5fad4d9cfcc8783e6c1f0b4acbe9fad",
-      "size": 3947784
+      "sha256": "2b3ed57596e555df7c71cd841c68e69b52f280df52a32ddda3a8fc76e583ad1e",
+      "size": 3947776
     },
     "globalresources_en.bndlxml05": {
-      "sha256": "f119c1a3324efd755f2f73413cefabff57b5e0573f1c4d0e3e4eadaf0c56a8af",
+      "sha256": "73fe836adeec6c3ec527a5a7fa100ba871707882642ffc5bcf07024ff0a304e5",
       "size": 601
     },
     "globalresources_en.subtitles.embb": {
-      "sha256": "c2c9d3d61a136673450f882948826bd633cc0b12cb2aed782de1167be3830822",
+      "sha256": "998c023d8cbfb48c6598c1fd67eb6a946a6127198db1b07adb79916c6535e712",
       "size": 3816584
     },
     "globalresources_en.subtitles.bndlxml05": {
@@ -21,11 +21,11 @@
       "size": 601
     },
     "font_latin.embb": {
-      "sha256": "1fd80117bbca2a6c1e0822dca87929f46d194f4a6da9f2fe495d3b2d02cf08ac",
-      "size": 2793349
+      "sha256": "ab278b6b27b52fcfb3ada4b06f73628799923e6b5ddce476a43dfb40c29ef702",
+      "size": 2793357
     },
     "font_latin.bndlxml05": {
-      "sha256": "c3f9839e6e0d3acc9cf0cf48d35094142d019c7047dd2d8e2a5e55c702d96a99",
+      "sha256": "31dc2b66c9c4dc31b8d96a472360e0e5a398894d087f3772a9893ec309e2cfa6",
       "size": 599
     }
   },
@@ -37,9 +37,9 @@
     "sorted": true,
     "bad_utf16": 0,
     "duplicate_hashes": 0,
-    "payload_size": 3947700,
+    "payload_size": 3947692,
     "payload_offset": 84,
-    "file_bytes": 3947784
+    "file_bytes": 3947776
   },
   "subtitles": {
     "index_count": 32638,
@@ -54,19 +54,19 @@
     "file_bytes": 3816584
   },
   "font": {
-    "file_bytes": 2793349,
-    "payload_size": 2793269,
+    "file_bytes": 2793357,
+    "payload_size": 2793277,
     "payload_offset": 80,
     "bundle_type": "Interface",
     "path": "interface\\fonts\\fonts_latin.gfx",
     "gfx_magic": "GFX\b",
     "gfx_magic_ok": true,
     "gfx_size_ok": true,
-    "gfx_bytes": 2793269
+    "gfx_bytes": 2793277
   },
   "tools": {
     "install.sh": "6dcc75319650ed3a4bd44c0501f6213209a2e54711987485e31f0e2606886213",
-    "tools/install.py": "39ec3ebf288ccacf2a66336092abc272db12343457f624a9fe5cb8dfaa600e32",
+    "tools/install.py": "aa33088c0dbcd7d94a1cee063e8562f8c6e35f859106db4c77ce50849c632de2",
     "tools/ltar05.py": "07c6cb333c5233b4ed7a52099f11d1fbe0a40dab6545b25b004b4122f7c6b54e",
     "tools/parse_embb.py": "23e9c0faed8c30de9fe8abc5e7627b0549cb3ad6c87c7e347871c760055bd798",
     "README.md": "6798939b83687c39b77612128e1da7780255e8e8b470b9a701fac5f55a460874",
